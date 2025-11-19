@@ -1,11 +1,11 @@
-import ErrorExample from "./tutorial/01-useState/01-error-example"; 
+import UseStateArray from './tutorial/01-useState/01-error-example';
 
 function App() {
   return (
     <div className="container">
-      <ErrorExample />
+      <UseStateArray />
     </div>
-  ) 
+  );
 }
 
 export default App;
