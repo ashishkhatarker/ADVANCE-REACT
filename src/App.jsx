@@ -1,9 +1,9 @@
-import MultipleEffects from './tutorial/02-useEffect/03-multiple-effects';
+import CleanUpFunction from './tutorial/02-useEffect/05-cleanup-function';
 
 function App() {
   return (
     <div className="container">
-      <MultipleEffects />
+      <CleanUpFunction />
     </div>
   );
 }
