@@ -1,9 +1,9 @@
-import CleanUpFunction from './tutorial/02-useEffect/05-cleanup-function';
+import List from './tutorial/04-leverage-javascript/List';
 
 function App() {
   return (
     <div className="container">
-      <CleanUpFunction />
+      <List />
     </div>
   );
 }
