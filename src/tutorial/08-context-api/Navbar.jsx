@@ -1,5 +1,11 @@
-import { useState } from 'react';
+import { useState,createContext } from 'react';
 import NavLinks from './NavLinks';
+import { useContext } from 'react';
+
+export const NavbarContext = createContext();
+
+// custom hook
+export const useAppContext = ()=> useContext(NavbarContext)
 
 const Navbar = () => {
   const [user, setUser] = useState({ name: 'praneel' });
@@ -8,10 +14,12 @@ const Navbar = () => {
     setUser(null);
   };
   return (
-    <div className='navbar'>
-      <h5>CONTEXT API</h5>
-      <NavLinks user={user} logout={logout} />
-    </div>
+    <NavbarContext value={{user,logout}}>
+      <div className="navbar">
+        <h5>CONTEXT API</h5>
+        <NavLinks />
+      </div>
+    </NavbarContext>
   );
 };
 export default Navbar;

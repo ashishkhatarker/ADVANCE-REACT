@@ -1,6 +1,9 @@
-const UserContainer = ({user, logout}) => {
+import { useAppContext } from "./Navbar";
 
+const UserContainer = () => {
 
+ const {user, logout} = useAppContext();
+//   return 'hello world';
   return (
     <div className="user-container">
       {user ? (
@@ -15,5 +18,5 @@ const UserContainer = ({user, logout}) => {
       )}
     </div>
   );
-}
-export default UserContainer
+};
+export default UserContainer;
