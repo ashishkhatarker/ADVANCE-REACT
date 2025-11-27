@@ -1,9 +1,9 @@
-import List from './tutorial/04-leverage-javascript/List';
+import Navbar from './tutorial/08-context-api/Navbar';
 
 function App() {
   return (
-    <div className="container">
-      <List />
+    <div >
+      <Navbar />
     </div>
   );
 }
