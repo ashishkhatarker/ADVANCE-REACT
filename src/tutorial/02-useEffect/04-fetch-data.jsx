@@ -6,7 +6,7 @@ const FetchData = () => {
 
   const fetchUser = useCallback(async () => {
     try {
-      const response = await fetch(url);
+      const response = await fetch(ur);
       const users = await response.json();
       setUsers(users);
       console.log(users);
