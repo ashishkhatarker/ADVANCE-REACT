@@ -1,9 +1,10 @@
-import ReducerBasics from './tutorial/09-useReducer/01-useReducer';
+
+import LowerState from './tutorial/10-performance/03-hooks';
 
 function App() {
   return (
     <div className='container'>
-      <ReducerBasics/>
+      <LowerState/>
     </div>
   );
 }
