@@ -1,22 +1,23 @@
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useCallback } from 'react';
 const url = 'https://api.github.com/users';
 
 const FetchData = () => {
   const [users, setUsers] = useState([]);
 
+  const fetchUser = useCallback(async () => {
+    try {
+      const response = await fetch(url);
+      const users = await response.json();
+      setUsers(users);
+      console.log(users);
+    } catch (error) {
+      console.log(error);
+    }
+  },[]) 
+
   useEffect(() => {
-    const FetchUser = async () => {
-      try {
-        const response = await fetch(url);
-        const users = await response.json();
-        setUsers(users);
-        console.log(users);
-      } catch (error) {
-        console.log(error);
-      }
-    };
-    FetchUser();
-  }, []);
+    fetchUser();
+  }, [fetchUser]);
 
   return (
     <section>
